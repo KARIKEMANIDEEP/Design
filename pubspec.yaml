@@ -1,0 +1,29 @@
+name: design
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  animate_do: ^3.0.2
+  scrollable_positioned_list: ^0.3.8
+  shared_preferences: ^2.5.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/max.png  # Correct path to the image file
+
+  # Uncomment and adjust if you have more assets or images
+  # - assets/images/
